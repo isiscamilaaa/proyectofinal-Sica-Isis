@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Delius&family=Luxurious+Roman&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Delius&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Luxurious+Roman&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Borel&family=Delius&family=Delius+Swash+Caps&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Luxurious+Roman&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-image: radial-gradient(#f5c1cf 1px, transparent 1px);
+  background-size: 25px 25px;
+}
+
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 40px;
+  background-color: white;
+}
+
+header div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* LOGO */
+.mariposa {
+  width: 150px;
+  animation: vuelo 2s infinite ease-in-out;
+}
+
+@keyframes vuelo {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0); }
+}
+
+.ummy {
+  font-family: "Delius", cursive;
+  color: #FFAEA5;
+  font-size: 200%;
+  margin: 0;
+}
+
+
+.carrito {
+  position: absolute;
+  top: 85px;
+  right: 40px;
+  width: 75px;
+  cursor: pointer;
+}
+
+
+nav ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 12px 35px;
+  border-radius: 40px;
+  box-shadow: 0 4px 12px rgba(244, 166, 193, 0.4);
+  margin-top: 20px;
+}
+
+nav ul a {
+  text-decoration: none;
+  font-family: "Delius", cursive;
+  color: #F76265;
+}
+
+
+main {
+  padding-top: 5%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+
+#contenedor-muffins {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  justify-items: center;
+  padding: 40px;
+}
+
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 15px;
+  border-radius: 15px;
+}
+
+.card img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 15px;
+  background-color: #F7C8D3;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  font-family: "Delius", cursive;
+  color: white;
+  margin: 5px 0;
+}
+
+.card p {
+  font-family: "Delius", cursive;
+  color: #100101;
+  margin: 0;
+}
+
+.card button {
+  background-color: #F76265;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+}
+
+
+
+.carrito-container {
+  display: none;
+  position: fixed;
+  top: 120px;
+  right: 20px;
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  width: 300px;
+  z-index: 100;
+}
+
+.carrito-container h2 {
+  font-family: "Delius", cursive;
+  color: #F76265;
+}
+
+.carrito-container button {
+  margin-top: 10px;
+  width: 100%;
+  background: #F76265;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 15px;
+  cursor: pointer;
+
+
+}
+
+
+.icono-carrito {
+  position: relative;
+}
+
+
+
+
+
+.footer {
+  background-color: white;
+  text-align: center;
+  padding: 70px 20px 30px;
+}
